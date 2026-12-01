@@ -3180,6 +3180,15 @@ suite('work locations adding', () => {
         element.remove();
     });
 
+    test('should not show bulletpoints before selected work locations', async () => {
+        addButton.click();
+        await element.updateComplete;
+
+        const item = element.shadowRoot.querySelector('.selected-location-list li');
+        assert.isNotNull(item);
+        assert.notInclude(getComputedStyle(item, '::before').content, '•');
+    });
+
     test('should allow adding the country after adding a city without changing country', async () => {
         element._region = 'styria';
         element._city = 'graz';
