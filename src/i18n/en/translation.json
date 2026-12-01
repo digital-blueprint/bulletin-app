@@ -546,7 +546,6 @@
         "field-description": "Job description",
         "field-description-en": "Job description (en)",
         "field-description-max-length": "Maximum 5000 characters",
-        "field-description-placeholder": "",
         "field-external-job-url": "Company Profile URL",
         "field-external-job-url-description": "Company Profile URL must start with https://",
         "field-job-category": "Availability for job categories",

@@ -2114,7 +2114,6 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
                                 name="description"
                                 lang="${this.lang}"
                                 label="${t('manage-job-offers.field-description')}"
-                                placeholder="${t('manage-job-offers.field-description-placeholder')}"
                                 .value="${this._description}"
                                 rows="18"
                                 maxlength="${JOB_DESCRIPTION_MAX_LENGTH}"
