@@ -7,7 +7,7 @@ import {setOverridesByGlobalCache} from '@dbp-toolkit/common/i18next.js';
 import {CountrySelect} from '@dbp-toolkit/country-select';
 import {createInstance} from '../i18n.js';
 import $ from 'jquery';
-import select2 from 'select2';
+import select2 from 'select2/dist/js/select2.js';
 import select2LangDe from '../../vendor/toolkit/packages/form-elements/src/i18n/de/select2';
 import select2LangEn from '../../vendor/toolkit/packages/form-elements/src/i18n/en/select2';
 import select2CSSPath from 'select2/dist/css/select2.min.css';
@@ -769,7 +769,8 @@ export class WorkLocationSelectElement extends DBPLitElement {
                 dropdownParent: this.$('#work-location-select-dropdown'),
             })
             .on('change', () => {
-                const nextValue = select.val() || '';
+                const value = select.val();
+                const nextValue = typeof value === 'string' ? value : '';
                 if (nextValue !== this.value) {
                     this.value = nextValue;
                     this._dispatchChange();
