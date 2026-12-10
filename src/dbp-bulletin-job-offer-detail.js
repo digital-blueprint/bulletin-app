@@ -555,7 +555,7 @@ export class JobOfferDetail extends ScopedElementsMixin(DBPBulletinLitElement) {
                             : '',
                     )}
                     ${this._renderCompanyMetaItem(
-                        t('company-form.field-url'),
+                        t('company-form.field-url-detail'),
                         website
                             ? html`
                                   <a
