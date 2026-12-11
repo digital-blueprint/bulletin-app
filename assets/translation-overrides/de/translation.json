@@ -26,12 +26,14 @@
     },
     "dbp-formalize-manage-fields": {
         "manage-fields": {
+            "cancel": "Abbrechen",
             "edit-form-permission": "Berechtigungen für das benutzerdefinierte Datenfeld bearbeiten",
             "edit-form-permission-modal-title": "Berechtigungen für das benutzerdefinierte Datenfeld bearbeiten",
             "edit-form-permission-modal-description": "Hier können Sie die Berechtigungen für das benutzerdefinierte Datenfeld „{{- formName}}“ bearbeiten.",
             "edit-collection-permission": "Berechtigungen für Datenfeldwerte bearbeiten",
             "edit-collection-permission-modal-title": "Berechtigungen für Datenfeldwerte bearbeiten",
-            "edit-collection-permission-modal-description": "Hier können Sie festlegen, wer die auswählbaren Werte des benutzerdefinierten Datenfelds „{{- formName}}“ bearbeiten darf."
+            "edit-collection-permission-modal-description": "Hier können Sie festlegen, wer die auswählbaren Werte des benutzerdefinierten Datenfelds „{{- formName}}“ bearbeiten darf.",
+            "save-item": "Speichern und schließen"
         }
     },
     "dbp-formalize-manage-forms-overview-page": {

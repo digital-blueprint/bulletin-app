@@ -26,12 +26,14 @@
     },
     "dbp-formalize-manage-fields": {
         "manage-fields": {
+            "cancel": "Cancel",
             "edit-form-permission": "Edit user-defined data field permissions",
             "edit-form-permission-modal-title": "Edit user-defined data field permissions",
             "edit-form-permission-modal-description": "Here you can edit the permissions for the user-defined data field {{- formName}}.",
             "edit-collection-permission": "Edit data field values permissions",
             "edit-collection-permission-modal-title": "Edit data field values permissions",
-            "edit-collection-permission-modal-description": "Here you can edit permissions for editing the selectable values of the user-defined data field {{- formName}}."
+            "edit-collection-permission-modal-description": "Here you can edit permissions for editing the selectable values of the user-defined data field {{- formName}}.",
+            "save-item": "Save and close"
         }
     },
     "dbp-formalize-manage-forms-overview-page": {
