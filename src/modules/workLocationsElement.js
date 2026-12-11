@@ -1570,6 +1570,7 @@ export class WorkLocationsElement extends ScopedElementsMixin(DBPLitElement) {
 
                 .selector-label {
                     flex: none;
+                    max-width: 100%;
                 }
 
                 .selector-stack button {
