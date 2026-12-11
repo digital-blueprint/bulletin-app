@@ -52,7 +52,7 @@
     },
     "dbp-formalize-edit-form-dialog": {
         "create-form": {
-            "create": "Publish",
+            "create": "Publish and close",
             "dialog-title": "Create new job offer",
             "field-form-type-placeholder": "Select option",
             "section-general": "",
@@ -60,7 +60,8 @@
         },
         "edit-form": {
             "dialog-title": "Edit job offer",
-            "success-updated": "Job offer updated successfully"
+            "success-updated": "Job offer updated successfully",
+            "save": "Save and close"
         }
     },
     "dbp-formalize-manage-form-submissions-page": {

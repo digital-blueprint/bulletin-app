@@ -1254,6 +1254,7 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                 id="career-profile-edit-modal"
                 modal-id="career-profile-edit-modal"
                 subscribe="lang"
+                sticky-footer
                 class="modal-width">
                 <div slot="title">
                     <h2 class="modal-title">${title}</h2>
@@ -1264,25 +1265,6 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                             <span class="required-asterisk">*</span>
                             ${t('career-profile-form.required-field-note')}
                         </p>
-                        <button
-                            id="career-profile-save-button"
-                            class="button is-primary save-button"
-                            type="button"
-                            ?disabled="${this._isSubmitting}"
-                            @click="${() => this._saveProfile()}">
-                            ${
-                                this._isSubmitting
-                                    ? html`
-                                          <dbp-mini-spinner></dbp-mini-spinner>
-                                      `
-                                    : html`
-                                          <dbp-icon name="save" aria-hidden="true"></dbp-icon>
-                                      `
-                            }
-                            <span class="button-label">
-                                ${t('career-profile-form.save-profile')}
-                            </span>
-                        </button>
                     </div>
                 </div>
                 <div slot="content">
@@ -1322,6 +1304,25 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                             ${t('career-profile-form.skip-to-close-button')}
                         </button>
                     </div>
+                </div>
+                <div slot="footer" class="sticky-footer">
+                    <button
+                        id="career-profile-save-button"
+                        class="button is-primary save-button"
+                        type="button"
+                        ?disabled="${this._isSubmitting}"
+                        @click="${() => this._saveProfile()}">
+                        ${
+                            this._isSubmitting
+                                ? html`
+                                      <dbp-mini-spinner></dbp-mini-spinner>
+                                  `
+                                : html`
+                                      <dbp-icon name="save" aria-hidden="true"></dbp-icon>
+                                  `
+                        }
+                        <span class="button-label">${t('career-profile-form.save-profile')}</span>
+                    </button>
                 </div>
             </dbp-modal>
         `;
@@ -1666,7 +1667,6 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
             .dialog-actions-bar {
                 display: flex;
                 justify-content: space-between;
-                padding-bottom: 1em;
             }
 
             .save-button {
@@ -1724,6 +1724,11 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                 margin-top: 1.5rem;
             }
 
+            .sticky-footer {
+                display: flex;
+                justify-content: flex-end;
+                padding-top: 10px;
+            }
             .button {
                 gap: 0.35rem;
             }

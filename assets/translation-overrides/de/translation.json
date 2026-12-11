@@ -53,7 +53,7 @@
     },
     "dbp-formalize-edit-form-dialog": {
         "create-form": {
-            "create": "Veröffentlichen",
+            "create": "Veröffentlichen und schließen",
             "dialog-title": "Neues Stellenangebot erstellen",
             "field-form-type-placeholder": "Option auswählen",
             "section-general": "",
@@ -61,7 +61,8 @@
         },
         "edit-form": {
             "dialog-title": "Stellenangebot bearbeiten",
-            "success-updated": "Stellenangebot erfolgreich aktualisiert"
+            "success-updated": "Stellenangebot erfolgreich aktualisiert",
+            "save": "Speichern und schließen"
         }
     },
     "dbp-formalize-manage-form-submissions-page": {

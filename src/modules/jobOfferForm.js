@@ -2602,7 +2602,7 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
             /* Sits directly below the tabs and above them, so it covers the shadow of the
                active tab that would otherwise bleed out as a line below it */
             .tab-panels {
-                padding-top: 1.5em;
+                padding-top: 0.3em;
                 background-color: var(--dbp-background);
                 position: relative;
                 z-index: 3;

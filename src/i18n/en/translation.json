@@ -170,7 +170,7 @@
         "interest-success-body": "The candidate has been notified and can now see your expression of interest.",
         "interest-title": "Express interest",
         "required-field-note": "marks a required field",
-        "save-profile": "Save",
+        "save-profile": "Save and close",
         "skip-to-close-button": "Skip to the close button",
         "skip-to-save-button": "Skip to the {{label}} button",
         "validation-required": "Please fill in all required fields.",
