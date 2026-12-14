@@ -1901,15 +1901,6 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
         return null;
     }
 
-    _skipLinkToSaveButton() {
-        this.dispatchEvent(
-            new CustomEvent('dbp-edit-form-skip-to-save-button', {
-                bubbles: true,
-                composed: true,
-            }),
-        );
-    }
-
     render() {
         const t = (key, opts) => /** @type {string} */ (this._i18n.t(key, opts));
         keepJobOfferAttachmentTranslations(t);
@@ -2246,27 +2237,7 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
                         </p>
                     </div>
 
-                    <!--
-                Hidden skip link at the end of the required fields. It allows keyboard and
-                screen reader users to jump directly to the save button in the pinned dialog
-                header, instead of tabbing back through all fields.
-            -->
-                    <div class="skip-links">
-                        <p id="mandatory-fields-end" class="visually-hidden">
-                            ${t('manage-job-offers.mandatory-fields-end')}
-                        </p>
-                        <button
-                            type="button"
-                            class="skip-link"
-                            aria-describedby="mandatory-fields-end"
-                            @click="${this._skipLinkToSaveButton}">
-                            ${t('manage-job-offers.skip-to-save-button', {
-                                label: this._isEditMode
-                                    ? t('manage-job-offers.save')
-                                    : t('manage-job-offers.publish'),
-                            })}
-                        </button>
-                    </div>
+                    <p class="visually-hidden">${t('manage-job-offers.mandatory-fields-end')}</p>
                 </div>
 
                 <div
@@ -2680,37 +2651,6 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
                 width: 1px;
                 margin: 0;
                 word-wrap: normal;
-            }
-
-            /* Skip links: hidden until they receive keyboard focus */
-            .skip-link {
-                position: absolute !important;
-                clip: rect(1px, 1px, 1px, 1px);
-                overflow: hidden;
-                height: 1px;
-                width: 1px;
-                word-wrap: normal;
-                appearance: none;
-                border: none;
-                padding: 0;
-                background: none;
-                font: inherit;
-                color: var(--dbp-accent);
-                text-decoration: underline;
-                cursor: pointer;
-            }
-
-            .skip-link:focus-visible {
-                position: static !important;
-                clip: auto;
-                overflow: visible;
-                display: inline-block;
-                height: auto;
-                width: auto;
-            }
-
-            .skip-links:focus-within {
-                margin-top: 1rem;
             }
 
             .mandatory-date-wrapper,
