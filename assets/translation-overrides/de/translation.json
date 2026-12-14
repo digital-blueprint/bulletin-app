@@ -55,7 +55,7 @@
     },
     "dbp-formalize-edit-form-dialog": {
         "create-form": {
-            "create": "Veröffentlichen und schließen",
+            "create": "Veröffentlichen",
             "dialog-title": "Neues Stellenangebot erstellen",
             "field-form-type-placeholder": "Option auswählen",
             "section-general": "",

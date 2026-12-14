@@ -45,6 +45,7 @@
     },
     "career-profile-form": {
         "additional-information": "Zusatzinformation",
+        "cancel": "Abbrechen",
         "create-error-title": "Fehler",
         "create-success": "Das Karriereprofil wurde erfolgreich gespeichert.",
         "create-success-title": "Karriereprofil erstellt",

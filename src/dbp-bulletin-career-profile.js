@@ -1306,6 +1306,13 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                     </div>
                 </div>
                 <div slot="footer" class="sticky-footer">
+                    <dbp-button
+                        type="is-secondary"
+                        no-spinner-on-click
+                        @click="${() => this._('#career-profile-edit-modal')?.close()}">
+                        <dbp-icon name="close" aria-hidden="true"></dbp-icon>
+                        <span class="button-label">${t('career-profile-form.cancel')}</span>
+                    </dbp-button>
                     <button
                         id="career-profile-save-button"
                         class="button is-primary save-button"
@@ -1728,6 +1735,7 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                 display: flex;
                 justify-content: flex-end;
                 padding-top: 10px;
+                gap: 10px;
             }
             .button {
                 gap: 0.35rem;
