@@ -2760,6 +2760,10 @@ class JobOfferEditFormElement extends ScopedElementsMixin(DBPLitElement) {
                 margin: 10px 0;
             }
 
+            .organization-field label {
+                font-weight: var(--dbp-label-font-weight, bolder);
+            }
+
             /* Required field asterisk — matches dbp form element convention */
             .required-star {
                 color: var(--dbp-danger, red);
