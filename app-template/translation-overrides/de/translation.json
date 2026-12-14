@@ -37,7 +37,6 @@
             "create": "Veröffentlichen",
             "dialog-title": "Neues Stellenangebot erstellen",
             "field-form-type-placeholder": "Option auswählen",
-            "section-general": "",
             "success-created": "Stellenangebot erfolgreich veröffentlicht"
         },
         "edit-form": {

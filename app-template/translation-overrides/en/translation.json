@@ -36,7 +36,6 @@
             "create": "Publish",
             "dialog-title": "Create new job offer",
             "field-form-type-placeholder": "Select option",
-            "section-general": "",
             "success-created": "Job offer published successfully"
         },
         "edit-form": {
