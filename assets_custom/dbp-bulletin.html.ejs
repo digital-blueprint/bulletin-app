@@ -164,6 +164,7 @@
     build-url='<%= buildInfo.url %>'
     build-time='<%= buildInfo.time %>'
     env='<%= buildInfo.env %>'
+    html-overrides="bulletin-content-overrides"
     default-enabled-feature-flags='<%= JSON.stringify(defaultEnabledFeatureFlags) %>'
     themes='[{"class": "light-theme", "icon": "sun", "name": "Light Mode"},
             {"class": "dark-theme", "icon": "night", "name": "Dark Mode"}]'
@@ -242,6 +243,53 @@
             <a rel="noopener" href="mailto:it-support@tugraz.at">Contact</a>
         </div>
     </dbp-translated>
+</template>
+
+<template id="bulletin-content-overrides">
+    <template id="dbp-formalize-manage-forms">
+        <div slot="additional-information">
+            <dbp-translated subscribe="lang">
+                <div slot="de">
+                    <style>
+                        .additional-information {
+                            margin-bottom: 1em;
+                            line-height: 1.4;
+                        }
+                        .additional-information a {
+                            text-decoration: underline;
+                        }
+                    </style>
+                    <p class="additional-information">
+                        Hier können Sie Stellenangebote veröffentlichen und bearbeiten, Bewerbungen zu Ihren Stellen ansehen sowie Rechte an andere Mitarbeitende vergeben.<br />
+                        Haben Sie sich an Ihrem Institut für eine Bewerberin*einen Bewerber entschieden, erfolgt der übliche Prozess für Neubesetzungen unverändert über das Portal ePAS+ (z. B. studentische Projektmitarbeitende, allg. Bedienstete) oder TUGRAZonline (studentische Mitarbeitende).<br />
+                        Nähere Informationen finden Sie im
+                        <a href="https://tu4u.tugraz.at/bedienstete/meine-fuehrungsaufgaben/personalagenden/aufnahme-von-mitarbeiterinnen" target="_blank">
+                            TU4U
+                        </a>.
+                    </p>
+                </div>
+                <div slot="en">
+                    <style>
+                        .additional-information {
+                            margin-bottom: 1em;
+                            line-height: 1.4;
+                        }
+                        .additional-information a {
+                            text-decoration: underline;
+                        }
+                    </style>
+                    <p class="additional-information">
+                        Here you can post and edit job openings, view applications for your positions, and assign permissions to other employees.<br />
+                        Once your department has selected a candidate, the standard hiring process will proceed as usual via the ePAS+ portal (e.g., student project assistants, general staff) or TUGRAZonline (student employees).<br />
+                        For more information, see
+                        <a href="https://tu4u.tugraz.at/bedienstete/meine-fuehrungsaufgaben/personalagenden/aufnahme-von-mitarbeiterinnen" target="_blank">
+                            TU4U
+                        </a>.
+                    </p>
+                </div>
+            </dbp-translated>
+        </div>
+    </template>
 </template>
 </<%= name %>>
 
