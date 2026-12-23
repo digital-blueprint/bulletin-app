@@ -746,13 +746,6 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                               `
                             : ''
                     }
-                    ${
-                        summary
-                            ? html`
-                                  <p>${summary}</p>
-                              `
-                            : ''
-                    }
                     <dl>
                         <dt>${t('career-profile-form.field-visibility-view-mode')}</dt>
                         <dd class="profile-visibility">
@@ -869,6 +862,15 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
                                 : ''
                         }
                     </dl>
+                    <div class="profile-summary">
+                        ${
+                            summary
+                                ? html`
+                                      <p>${summary}</p>
+                                  `
+                                : ''
+                        }
+                    </div>
                 </div>
             </div>
         `;
@@ -1477,7 +1479,6 @@ class CareerProfileActivity extends ScopedElementsMixin(DBPBulletinLitElement) {
             }
 
             .student-teaser {
-                font-weight: bolder;
                 font-size: 1.25rem;
             }
 
